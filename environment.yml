@@ -1,0 +1,18 @@
+# Direct dependencies, pinned so every platform gets the same versions.
+# Teammates install from conda-lock.yml, not from this file.
+# After editing this file, regenerate the lockfile (see README.md).
+name: student-dropout
+channels:
+  - https://repo.anaconda.com/pkgs/main
+  - nodefaults
+dependencies:
+  - python=3.14.10
+  - numpy=2.5.4
+  - pandas=3.0.6
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - matplotlib=3.11.2
+  - threadpoolctl=3.7.0
+  - jupyterlab=4.6.4
+  - ipykernel=7.3.0
+  - nbdime=4.0.4
